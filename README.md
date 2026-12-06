@@ -47,6 +47,11 @@
   <img src="resources/Select a keypair.png" alt="Select Keypair" width="900" />  
 </p>  
 
+* Select Allow HTTP traffic from the internet
+  <p align="center">  
+  <img src="Allow http inbound port 80.png" alt="Select Allow HTTP " width="900" />  
+</p> 
+
 * Select the Launch instance button 
 <p align="center">  
   <img src="resources/Select end Launch instance button.png" alt="Select Launch Instance" width="900" />  
